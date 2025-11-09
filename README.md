@@ -1,21 +1,25 @@
-# Hangman
+# Rock Paper Scissors
 
-Console-based Hangman implementation with ASCII art for the gallows at each life stage, a banner, and a large built-in English word list.
+Simple terminal game that lets you play Rock, Paper, Scissors against the computer. The script prints ASCII art for each hand sign and keeps looping until you decide to quit.
 
 ## Requirements
 
-- Python 3.8 or newer
+- Python 3.8 or newer (only standard library modules are used).
 
-## Run the game
+## Running the Game
 
 ```bash
-python hangman.py
+python rock_paper_scissors.py
 ```
 
-Gameplay highlights:
+You will see the banner and be prompted to enter a move.
 
-- A random word is picked from `word_list`.
-- You guess one letter per turn; repeated guesses are ignored.
-- Each incorrect guess advances to the next `stages` drawing.
-- When the drawing is complete, the game ends in a loss; guessing the full word first ends in a win.
+## Gameplay
 
+- Type `0` for rock, `1` for paper, or `2` for scissors, then press Enter.
+- The computer randomly selects its move and the outcome is displayed.
+- Type `q` at any prompt to exit the game.
+
+## Customizing
+
+The ASCII logos and messages live in `rock_paper_scissors.py`. Feel free to tweak the art, change the messaging, or add score tracking to extend the game.
